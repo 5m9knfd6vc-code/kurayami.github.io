@@ -268,7 +268,7 @@ img { max-width: 100%; display: block; }
   .row { grid-template-columns: 340px 1fr; }
 }
 
-/* bootstrap ломал часть стилей, возвращаем как было */
+
 a:hover { color: var(--text); }
 
 .card {
@@ -292,7 +292,7 @@ a:hover { color: var(--text); }
 
 .mark { padding: 0; }
 
-/* кнопки и форма */
+
 .buttons {
   display: flex;
   flex-wrap: wrap;
